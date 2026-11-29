@@ -1,0 +1,130 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: "Poppins", Arial, sans-serif;
+    background-color: #f4fbf8;
+    color: #333333;
+}
+
+.form-page {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    padding: 2rem 1rem;
+}
+
+.form-card {
+    width: 100%;
+    max-width: 680px;
+    padding: 2rem;
+    background-color: #ffffff;
+    border: 2px solid #d8f3e6;
+    border-radius: 12px;
+}
+
+.back-link {
+    color: #2a7f62;
+    text-decoration: none;
+}
+
+h1 {
+    margin-bottom: 0.25rem;
+}
+
+.intro {
+    margin-top: 0;
+    margin-bottom: 1.5rem;
+    color: #666666;
+}
+
+.form-field {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 1rem;
+}
+
+.form-field > label,
+.form-field legend {
+    margin-bottom: 0.35rem;
+    font-weight: 600;
+}
+
+.form-control {
+    width: 100%;
+    padding: 0.7rem 0.8rem;
+    border: 1px solid #7fd1ae;
+    border-radius: 7px;
+    font: inherit;
+}
+
+.form-control:focus,
+.form-control.field-focused {
+    outline: 2px solid #ffc0d3;
+    border-color: #ee7fa5;
+}
+
+.form-control.input-error {
+    border: 2px solid #b83b6b;
+    background-color: #fff0f5;
+}
+
+.form-control.input-valid {
+    border: 2px solid #2a7f62;
+}
+
+.radio-field {
+    border: 1px solid #d8f3e6;
+    border-radius: 8px;
+    padding: 0.8rem;
+}
+
+.radio-field label {
+    display: inline-flex;
+    align-items: center;
+    margin-right: 1rem;
+    font-weight: 400;
+}
+
+.radio-field.input-error {
+    border: 2px solid #b83b6b;
+    background-color: #fff0f5;
+}
+
+.error-message {
+    min-height: 1.2rem;
+    color: #b83b6b;
+    font-size: 0.8rem;
+}
+
+.form-message {
+    color: #2a7f62;
+    font-size: 0.9rem;
+}
+
+.submit-button {
+    padding: 0.7rem 1.2rem;
+    border: 1px solid #ffc0d3;
+    border-radius: 8px;
+    background-color: #ffc0d3;
+    font: inherit;
+    cursor: pointer;
+}
+
+.submit-button:hover {
+    background-color: #ffa9c6;
+}
+
+@media (max-width: 520px) {
+    .form-card {
+        padding: 1.25rem;
+    }
+
+    .radio-field label {
+        display: flex;
+        margin-bottom: 0.4rem;
+    }
+}

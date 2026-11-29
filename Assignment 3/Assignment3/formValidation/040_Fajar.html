@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>FinSlayy - Goal Readiness Assessment</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="040_Fajar.css">
+    <script src="040_Fajar.js" defer></script>
+</head>
+<body>
+    <main class="form-page">
+        <section class="form-card">
+            <a class="back-link" href="../index.html">&larr; Back to FinSlayy</a>
+            <p class="eyebrow">PERSONAL FINANCE PLANNER</p>
+            <h1>Financial Goal Readiness</h1>
+            <p class="intro">Tell us about one savings goal. FinSlayy will check your details and estimate how long it may take to reach your target.</p>
+
+            <form id="goal-readiness-form" novalidate>
+                <h2 class="section-title">Your details</h2>
+                <div class="form-grid">
+                    <div class="form-field">
+                        <label for="full-name">Full name</label>
+                        <input class="form-control" type="text" id="full-name" name="fullName" placeholder="Enter your name">
+                        <span class="error-message" id="full-name-error"></span>
+                    </div>
+
+                    <div class="form-field">
+                        <label for="email">Email address</label>
+                        <input class="form-control" type="email" id="email" name="email" placeholder="name@example.com">
+                        <span class="error-message" id="email-error"></span>
+                    </div>
+
+                    <div class="form-field">
+                        <label for="phone">Mobile number</label>
+                        <input class="form-control" type="text" id="phone" name="phone" inputmode="numeric" placeholder="03001234567">
+                        <span class="help-text">Use 11 digits starting with 03.</span>
+                        <span class="error-message" id="phone-error"></span>
+                    </div>
+
+                    <div class="form-field">
+                        <label for="postal-code">Postal code</label>
+                        <input class="form-control" type="text" id="postal-code" name="postalCode" inputmode="numeric" placeholder="e.g. 44000">
+                        <span class="error-message" id="postal-code-error"></span>
+                    </div>
+                </div>
+
+                <h2 class="section-title">Your savings goal</h2>
+                <div class="form-field">
+                    <label for="goal-title">What are you saving for?</label>
+                    <input class="form-control" type="text" id="goal-title" name="goalTitle" placeholder="e.g. New laptop">
+                    <span class="error-message" id="goal-title-error"></span>
+                </div>
+
+                <div class="form-grid">
+                    <div class="form-field">
+                        <label for="goal-category">Goal category</label>
+                        <select class="form-control" id="goal-category" name="goalCategory">
+                            <option value="">Choose a category</option>
+                            <option value="Education">Education</option>
+                            <option value="Emergency fund">Emergency fund</option>
+                            <option value="Technology">Technology</option>
+                            <option value="Travel">Travel</option>
+                            <option value="Personal purchase">Personal purchase</option>
+                            <option value="Other">Other</option>
+                        </select>
+                        <span class="error-message" id="goal-category-error"></span>
+                    </div>
+
+                    <div class="form-field">
+                        <label for="target-amount">Target amount (Rs.)</label>
+                        <input class="form-control" type="number" id="target-amount" name="targetAmount" min="1" step="1" placeholder="e.g. 100000">
+                        <span class="error-message" id="target-amount-error"></span>
+                    </div>
+
+                    <div class="form-field">
+                        <label for="current-savings">Current savings (Rs.)</label>
+                        <input class="form-control" type="number" id="current-savings" name="currentSavings" min="0" step="1" placeholder="e.g. 25000">
+                        <span class="error-message" id="current-savings-error"></span>
+                    </div>
+
+                    <div class="form-field">
+                        <label for="monthly-saving">Amount you can save monthly (Rs.)</label>
+                        <input class="form-control" type="number" id="monthly-saving" name="monthlySaving" min="1" step="1" placeholder="e.g. 10000">
+                        <span class="error-message" id="monthly-saving-error"></span>
+                    </div>
+                </div>
+
+                <fieldset class="choice-group" id="timeframe-group">
+                    <legend>When would you like to reach this goal?</legend>
+                    <label><input type="radio" name="timeframe" value="3"> 3 months</label>
+                    <label><input type="radio" name="timeframe" value="6"> 6 months</label>
+                    <label><input type="radio" name="timeframe" value="12"> 12 months</label>
+                    <span class="error-message" id="timeframe-error"></span>
+                </fieldset>
+
+                <div class="confirm-group" id="confirm-group">
+                    <label><input type="checkbox" id="confirm-details" name="confirmDetails"> I have checked the amounts and entered my own estimates.</label>
+                    <span class="error-message" id="confirm-details-error"></span>
+                </div>
+
+                <button type="submit" class="submit-button">Check my goal readiness</button>
+                <p id="form-message" class="form-message" role="status"></p>
+                <section id="goal-result" class="result-card" aria-live="polite" hidden></section>
+            </form>
+        </section>
+    </main>
+</body>
+</html>

@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Goals &amp; Investment - FinSlayy</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../../index.css">
+    <link rel="stylesheet" href="../css/pages.css">
+    <script src="../../index.js" defer></script>
+    <script src="../js/goals.js" defer></script>
+</head>
+<body data-page="goals" data-path-prefix="../../">
+    <div class="layout">
+        <aside id="shared-sidebar" class="sidebar"></aside>
+        <div class="main">
+            <div id="shared-topbar"></div>
+
+            <main>
+                <div class="heading-with-button">
+                    <div>
+                        <h1>Your Financial Goals</h1>
+                        <p class="muted">Set a target and track your saving progress.</p>
+                    </div>
+                    <a href="#add-goal" class="btn">Add New Goal</a>
+                </div>
+
+                <!-- Goal cards are generated from the goals array in goals.js. -->
+                <section class="row" id="goal-list" aria-label="Financial goals"></section>
+
+                <div class="row">
+                    <section class="card col-wide">
+                        <h2>Recommended Investment Plan</h2>
+                        <p class="muted">Based on your goals and your risk preference (low to medium), we suggest:</p>
+                        <ul class="plan-list">
+                            <li>Emergency fund: 3-6 months of expenses</li>
+                            <li>Conservative investment: 40%</li>
+                            <li>Balanced investment: 40%</li>
+                            <li>Growth investment: 20%</li>
+                        </ul>
+                        <a class="btn btn-outline" href="chat.html">View details</a>
+                    </section>
+
+                    <section class="card col-narrow">
+                        <h2>Investment Overview</h2>
+                        <p class="muted">Total invested</p>
+                        <p class="invested-total" id="invested-total">Rs. 45,000</p>
+                        <div class="table-scroll">
+                            <table>
+                                <caption>Where your money is invested</caption>
+                                <thead>
+                                    <tr><th scope="col">Type</th><th scope="col">Risk</th><th scope="col" class="amount">Amount</th></tr>
+                                </thead>
+                                <tbody id="investment-list"></tbody>
+                            </table>
+                        </div>
+                    </section>
+                </div>
+
+                <section id="add-goal" class="card">
+                    <form id="add-goal-form">
+                        <fieldset>
+                            <legend>Add a new goal</legend>
+                            <div class="form-row">
+                                <div class="form-field">
+                                    <label for="goal-name">Goal name</label>
+                                    <input type="text" id="goal-name" name="goal" placeholder="e.g. University fees" required>
+                                </div>
+                                <div class="form-field">
+                                    <label for="goal-amount">Target amount (Rs.)</label>
+                                    <input type="number" id="goal-amount" name="amount" min="1" required>
+                                </div>
+                            </div>
+                            <div class="form-row">
+                                <div class="form-field">
+                                    <label for="goal-date">Target date</label>
+                                    <input type="date" id="goal-date" name="date" required>
+                                </div>
+                                <div class="form-field">
+                                    <label for="goal-risk">Risk preference</label>
+                                    <select id="goal-risk" name="risk">
+                                        <option value="low">Low</option>
+                                        <option value="medium">Medium</option>
+                                        <option value="high">High</option>
+                                    </select>
+                                </div>
+                            </div>
+                            <button type="submit" class="btn">Save goal</button>
+                            <p class="muted" id="goal-message" role="status"></p>
+                        </fieldset>
+                    </form>
+                </section>
+            </main>
+
+            <div id="shared-footer"></div>
+        </div>
+    </div>
+</body>
+</html>

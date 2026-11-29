@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FinSlayy - Budget Calculator</title>
+
+    <link rel="stylesheet" href="../index.css">
+    <link rel="stylesheet" href="Budget_Calculator.css">
+
+    <script src="Budget_Calculator.js" defer></script>
+</head>
+<body>
+    <main class="budget-page">
+        <section class="budget-card">
+
+            <a href="../index.html" class="back-link">
+                &larr; Back to FinSlayy
+            </a>
+
+            <h1>50/30/20 Budget Calculator</h1>
+
+            <p>
+                Enter your monthly income to divide your budget
+                into needs, wants, and savings.
+            </p>
+
+            <div class="budget-field">
+                <label for="bonus-income">Monthly Income (Rs.)</label>
+                <input
+                    type="number"
+                    id="bonus-income"
+                    placeholder="Enter your monthly income"
+                    min="1"
+                >
+            </div>
+
+            <button type="button" id="calculate-budget">
+                Calculate Budget
+            </button>
+
+            <p id="bonus-message" role="status"></p>
+
+            <section id="budget-results" hidden>
+                <h2>Your Budget Breakdown</h2>
+
+                <div class="result-item">
+                    <h3>Needs - 50%</h3>
+                    <p id="needs-result"></p>
+                </div>
+
+                <div class="result-item">
+                    <h3>Wants - 30%</h3>
+                    <p id="wants-result"></p>
+                </div>
+
+                <div class="result-item">
+                    <h3>Savings - 20%</h3>
+                    <p id="future-result"></p>
+                </div>
+            </section>
+
+        </section>
+    </main>
+</body>
+</html>

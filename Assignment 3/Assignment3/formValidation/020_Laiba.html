@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>FinSlayy-Financial Profile Form</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="020_Laiba.css">
+    <script src="020_Laiba.js" defer></script>
+</head>
+<body>
+    <main class="form-page">
+        <section class="form-card">
+            <a class="back-link" href="../index.html">&larr; Back to FinSlayy</a>
+            <h1>Financial Profile</h1>
+            <p class="intro">Enter your details to create your FinSlayy financial profile.</p>
+
+            <form id="financial-profile-form" novalidate>
+                <div class="form-field">
+                    <label for="full-name">Full name</label>
+                    <input class="form-control" type="text" id="full-name" name="fullName" placeholder="Enter your full name">
+                    <span class="error-message" id="full-name-error"></span>
+                </div>
+
+                <div class="form-field">
+                    <label for="email">Email address</label>
+                    <input class="form-control" type="email" id="email" name="email" placeholder="example@email.com">
+                    <span class="error-message" id="email-error"></span>
+                </div>
+
+                <div class="form-field">
+                    <label for="phone">Mobile number (03XXXXXXXXX)</label>
+                    <input class="form-control" type="text" id="phone" name="phone" placeholder="03001234567">
+                    <span class="error-message" id="phone-error"></span>
+                </div>
+
+                <div class="form-field">
+                    <label for="monthly-income">Monthly income (Rs.)</label>
+                    <input class="form-control" type="number" id="monthly-income" name="monthlyIncome" min="1000" placeholder="e.g. 50000">
+                    <span class="error-message" id="monthly-income-error"></span>
+                </div>
+
+                <div class="form-field">
+                    <label for="goal-amount">Target savings amount (Rs.)</label>
+                    <input class="form-control" type="number" id="goal-amount" name="goalAmount" min="1" placeholder="e.g. 20000">
+                    <span class="error-message" id="goal-amount-error"></span>
+                </div>
+
+                <fieldset class="form-field radio-field" id="status-group">
+                    <legend>Current status</legend>
+                    <label><input type="radio" name="status" value="Student"> Student</label>
+                    <label><input type="radio" name="status" value="Employed"> Employed</label>
+                    <label><input type="radio" name="status" value="Self-employed"> Self-employed</label>
+                    <span class="error-message" id="status-error"></span>
+                </fieldset>
+
+                <div class="form-field">
+                    <label for="financial-goal">Main financial goal</label>
+                    <select class="form-control" id="financial-goal" name="financialGoal">
+                        <option value="">Select your goal</option>
+                        <option value="Emergency fund">Build an emergency fund</option>
+                        <option value="Education">Save for education</option>
+                        <option value="Shopping">Save for shopping</option>
+                        <option value="Investment">Start investing</option>
+                    </select>
+                    <span class="error-message" id="financial-goal-error"></span>
+                </div>
+
+                <button type="submit" class="submit-button">Submit Profile</button>
+                <p id="form-message" class="form-message" role="status"></p>
+            </form>
+        </section>
+    </main>
+</body>
+</html>

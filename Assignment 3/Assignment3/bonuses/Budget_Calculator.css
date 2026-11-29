@@ -1,0 +1,145 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #fff5f7;
+    color: #45404a;
+}
+
+.budget-page {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 30px 16px;
+}
+
+.budget-card {
+    width: 100%;
+    max-width: 680px;
+    padding: 35px;
+    background: #ffffff;
+    border: 1px solid #f5dce5;
+    border-radius: 18px;
+    box-shadow: 0 6px 22px rgba(190, 130, 155, 0.12);
+}
+
+.back-link {
+    display: inline-block;
+    color: #d47798;
+    text-decoration: none;
+    font-weight: 600;
+    margin-bottom: 20px;
+}
+
+.back-link:hover {
+    text-decoration: underline;
+}
+
+h1 {
+    margin: 5px 0 12px;
+    color: #bd6688;
+    font-size: 28px;
+}
+
+.budget-card > p {
+    color: #817781;
+    line-height: 1.6;
+}
+
+.budget-field {
+    margin: 28px 0 20px;
+}
+
+.budget-field label {
+    display: block;
+    margin-bottom: 10px;
+    font-weight: 600;
+}
+
+.budget-field input {
+    width: 100%;
+    padding: 14px;
+    border: 1px solid #e8dce3;
+    border-radius: 9px;
+    font-size: 16px;
+    outline: none;
+    background: #fffafb;
+    color: #45404a;
+}
+
+.budget-field input:focus {
+    border-color: #9bcdbd;
+    box-shadow: 0 0 0 3px rgba(155, 205, 189, 0.18);
+}
+
+#calculate-budget {
+    width: 100%;
+    padding: 14px;
+    border: none;
+    border-radius: 9px;
+    background: #d98da9;
+    color: white;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.2s ease;
+}
+
+#calculate-budget:hover {
+    background: #c87898;
+}
+
+#bonus-message {
+    margin-top: 16px;
+    color: #817781;
+    line-height: 1.5;
+}
+
+#budget-results {
+    margin-top: 28px;
+}
+
+#budget-results[hidden] {
+    display: none;
+}
+
+#budget-results h2 {
+    color: #bd6688;
+    font-size: 21px;
+    margin-bottom: 16px;
+}
+
+.result-item {
+    padding: 16px 18px;
+    margin-top: 12px;
+    background: #eff9f5;
+    border: 1px solid #d9eee5;
+    border-radius: 10px;
+}
+
+.result-item h3 {
+    margin: 0 0 8px;
+    color: #679b88;
+    font-size: 16px;
+}
+
+.result-item p {
+    margin: 0;
+    color: #45404a;
+    font-size: 20px;
+    font-weight: 700;
+}
+
+@media (max-width: 600px) {
+    .budget-card {
+        padding: 23px 18px;
+    }
+
+    h1 {
+        font-size: 23px;
+    }
+}
