@@ -41,16 +41,11 @@ Assignment3/
 4.Group Members:
 
 Roll Number| Name          | Role
- 020       | Laiba Iftikhar| Group Leader
- 040       | Fajar Naeem   | Group Member
+ 040       | Fajar Naeem   | Group Leader
+ 020       | Laiba Iftikhar| Group Member
 
-5.Demo URLs:
 
-Roll Number| Name| GitHub Repository| Vercel Deployment
-020| Laiba Iftikhar| To be added| To be added
-040| Fajar Naeem| To be added| To be added
-
-6.Contributions
+5.Contributions
 
 Part 1: Dynamic Rendering, Shared Layout and Lazy Loading
 
@@ -71,11 +66,11 @@ Part 3: Individual Form Validation
 
 Each group member independently developed a separate form validation implementation.
 
-Member| Files| Description
+Member              | Files                                      | Description
 Laiba Iftikhar (020)| 020_Laiba.html, 020_Laiba.css, 020_Laiba.js| Individual form validation
-Fajar Naeem (040)| 040_Fajar.html, 040_Fajar.css, 040_Fajar.js| Financial Aid Application Form
+Fajar Naeem (040)   | 040_Fajar.html, 040_Fajar.css, 040_Fajar.js| Financial Aid Application Form
 
-7.Bonus Tasks:
+6.Bonus Tasks:
 
 Bonus 2: Persistent Navbar / UI State
 
@@ -96,5 +91,15 @@ Budget Calculator
 Project: FinSlayy
 Course: Web Application Development
 Assignment: Assignment 3
-Group Leader: Laiba Iftikhar
-Group Member: Fajar Naeem
+
+GITHUB Repositories:
+Fajar Naeem:https://github.com/FajarNaeem01/WAD-CS324-Web-Application-Development.git  
+Laiba Iftikhar:https://github.com/Laiba246/WAD-CS324/blob/main/README.md
+
+Deployment Link:
+
+GitHub: (Fajar)https://fajarnaeem01.github.io/WAD-CS324-Web-Application-Development/
+(Laiba) https://laiba246.github.io/WAD-CS324/
+
+Vercel: (Fajar) https://wad-cs324-web-application-developme.vercel.app/
+(Laiba) https://wad-cs324-web-application-developme.vercel.app
