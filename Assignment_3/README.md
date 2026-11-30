@@ -102,4 +102,4 @@ GitHub: (Fajar)https://fajarnaeem01.github.io/WAD-CS324-Web-Application-Developm
 (Laiba) https://laiba246.github.io/WAD-CS324/
 
 Vercel: (Fajar) https://wad-cs324-web-application-developme.vercel.app/
-(Laiba) https://wad-cs324-web-application-developme.vercel.app
+(Laiba) https://wad-cs324-omega.vercel.app/
